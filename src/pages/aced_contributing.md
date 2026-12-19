@@ -98,6 +98,38 @@ Here's an example of a basic prototype of a custom lighter:
 
 Change the `id`, `name` and `description` fields to your liking. The `sprite` field must match whatever you named your RSI to display properly. Once the prototype is put in the `lighters.yml` file, it should be available in the sandbox menu.
 
+Currently, there's no way to actually obtain said lighter without the use of the sandbox menu. Let's make it so your lighter actually shows up in the loadout menu!
+
+Create a new file at `Resources/Prototypes/_Gearstation/Loadouts/LoadoutGroups` (create the folders if they don't exist) named `trinkets.yml` if it doesn't exist. Here's an example loadout:
+
+```
+- type: loadout
+  id: WhiskeyLighter
+  storage:
+    back:
+      - WhiskeyLighter
+  groupBy: "smokeables"
+```
+
+Simply replace `WhiskeyLighter` with the `id` property of the prototype you provided earlier. Next up on our list is adding the loadout to the default loadout groups.
+
+Go to `Resources/Prototypes/Loadouts/LoadoutGroups/loadout_groups.yml`, and append your newly made loadout to the end of the `Trinkets` loadout group. It should look a little something like this:
+
+```
+  - PersonalAI
+  - ClothingMaskBreathTube
+  - GoldenPersonalAI # Starlight end
+  - AACTablet # DeltaV
+  - WhiskeyLighter # Gear
+
+- type: loadoutGroup
+  id: Glasses
+  name: loadout-group-glasses
+  minLimit: 0
+```
+
+Remember to add the `# Gear` at the end of your loadout's ID to ensure that the namespace guidelines are followed.
+
 ## Testing
 
 Run `RUN_THIS.py` with Python, then launch the client and server  (`runclient` and `runserver`). The client window should open up after a while, and you should be greeted to a main menu. Connect to localhost, and you should be teleported to a dev area if everything went right. Open the sandbox menu (default B) and click on "Spawn Entities". Search for your lighter. If you did everything correctly it should show up, and you should be able to spawn it, and well, use it, too.
