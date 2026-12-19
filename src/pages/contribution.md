@@ -39,7 +39,6 @@ Gear is focused on being accessible for anyone to learn, so quality may not be a
     - Comment your code. Please.
     - Consider readability when writing code. Do not respond to the siren's call of having everything on one line.
 
-
 ## PR Guidelines
 ### For contributors:
 1. Follow the format:
