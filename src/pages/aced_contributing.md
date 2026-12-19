@@ -74,7 +74,7 @@ This file ensures that the flame animation is, well, animated and that your spri
 
 ## Prototyping
 
-With the sprites out of the way, you can now start actually implementing the lighter in. Create a new file at `Resources/Prototypes/_Gearstation/Entities/Objects/Tools/` (create the folders if they don't exist) named `lighters.yml` if it doesn't exist.
+With the sprites out of the way, you can now start actually implementing the lighter in. Create a new file at `Resources/Prototypes/_Gearstation/Entities/Objects/Tools` (create the folders if they don't exist) named `lighters.yml` if it doesn't exist.
 
 Here's an example of a basic prototype of a custom lighter:
 
