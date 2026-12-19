@@ -108,7 +108,7 @@ Create a new file at `Resources/Prototypes/_Gearstation/Loadouts/LoadoutGroups` 
   storage:
     back:
       - WhiskeyLighter
-  groupBy: "smokeables"
+  groupBy: "smokeables_gear"
 ```
 
 Simply replace `WhiskeyLighter` with the `id` property of the prototype you provided earlier. Next up on our list is adding the loadout to the default loadout groups.
