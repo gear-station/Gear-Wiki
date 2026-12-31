@@ -17,3 +17,5 @@
         - [Security Procedure SOP](pages/SOP/Security_Procedure_SOP.md)
     - [Service SOP](pages/SOP/Service_SOP.md)
     - [Skeleton SOP](pages/SOP/Skeleton_SOP.md)
+- [Server Rules](pages/Rules/SL_Reduced_Rules.md)
+    - [Metashield](pages/Rules/Metashield.md)
