@@ -1,65 +1,58 @@
 
-# General SOP
+# General Standard Operating Procedures
 
-This SOP is for general crew members, and applies to all crew on the station. 
+These Standard Operating Procedures (SOPs) cover all crew members.
 
 ## Alert Levels Overview
 
-Alert levels represent the danger that is currently directed towards the station. 
+Alert levels represent the danger posed to the station at any given time. The alert level can be changed through the communications console or management tablets. The below procedures outline the meaning of the alert levels as well as who can call it, and when.
 
-Standard Codes:
+### Standard Codes:
 
-Code Green: Standard alert at the start of the shift, no danger.
+<details>
+  
+<summary>Code Green: Standard alert at the start of the shift - no danger posed to the station or it's crew. </summary>
 
-Code Blue: Danger has been shown to be present on the station
-
-Code Red: There is active danger towards the station crew.
-
-Special Codes:
-
-Code Gamma: There is a threat of total station destruction.
-
-Code Delta: The onboard nuclear device has been armed, station destruction is imminent.
-
-Code Yellow: There is an atmospheric or structural threat to the station.
-
-Code Orange: The station has taken critical structural damage, and is unlikely to recover.
-
-Code Violet: There is a biohazard threat on board the station.
-
-### Code Green
-
+***
 #### Called by:
 
 Any Command member.
+
 #### Conditions:
 
 Default Alert Code at the start of the shift. Should not change unless a threat is suspected/confirmed.
   
 OR
 
-All confirmed/suspected threats to the station and/or crew have been handled. If there is no further threat after 10+ minutes on Code Blue, Code Green should be called.
+All confirmed/suspected threats to the station and/or crew have been handled. After 10 minutes of Code Blue with no confirmed threat, the alert level should be lowered to Green.
 
 #### General Crew:
 
 1. The Vault is not to be opened by non-command members. 
 
-2. Crew are recommended to enable their suit sensors.
+2. Crew are advised to enable their suit sensors.
 
 3. Crew members are advised to not wear hardsuits or emergency EVA suits, unless responding to an emergency or required for their job.
+
+
 ### Security:
 
-1. All weapons must not be visible unless in pursuit of a suspect.
+1. All weapons must be stowed and out of sight unless in pursuit of a suspect. 
 
-2. Armory weapons must remain inside of the Armory, however may be used for training purposes.
+2. Armory weapons must remain inside of the Armory, but may be used for training by approval of the Head of Security or Gunnery Sergeant.
 
-3. Random searches are not permitted without a search warrant. However, searches may be conducted against an individual if a member of security or command has witnessed that individual committing a crime.
+3. Random searches are not permitted without a search warrant. Searches may be conducted against an individual if a member of security or command has witnessed that individual committing a crime.
 
-### Code Blue
+***
+</details>
 
+<details>
+<summary>Code Blue: There is a suspected threat on-board the station, or at a nearby location in space. </summary>
+
+***
 #### Called by:
 
-Any two Command members, HoS, or Captain.
+Any two Command members, the Head of Security, or the Captain.
 
 #### Conditions:
 
@@ -67,13 +60,13 @@ There is a suspected threat on-board the station, or at a nearby location in spa
 
 OR
 
-Confirmed Code Red threats have been properly handled or subsided on their own. It is recommended that, after 10+ minutes on Code Red without any hostile activity, Code Blue be called.
+Confirmed Code Red threats have been properly handled or subsided on their own. After 10 minutes of Code Red with no confirmed threat, the alert level should be lowered to Blue.
 
 #### General Crew:
 
 1. Personnel are to report any suspicious activity to the nearest member of Security.
 
-2. Personnel are highly encouraged not to be inside maintenance areas.
+2. Personnel are highly encouraged to stay out of maintenance areas.
 
 3. Visitors to the station are recommended to stay in public areas.
 
@@ -81,11 +74,13 @@ Confirmed Code Red threats have been properly handled or subsided on their own. 
 
 #### Security:
 
-1. Weapons may be visible.
+1. Weapons may be visible on your person.
 
-2. Armory weapons are permitted outside of the brig on a selective basis.
+2. Armory weapons are permitted outside of the brig on a selective basis according to the Head of Security or Gunnery Sergeant.
 
 3. Random searches are encouraged. Security personnel may detain any personnel refusing a random search.
+
+
 #### Engineering:
 
 1. A thorough check of all power sources is heavily encouraged.
@@ -94,33 +89,40 @@ Confirmed Code Red threats have been properly handled or subsided on their own. 
 
 #### Medical:
 
-Emergency access is recommended to be disabled from all medical entrances.
+Medbay doors are recommended to not have Emergency Access enabled.
+
 #### Command:
 
 1. A role-call of all department personnel should be conducted. Any missing members should be reported to security.
 
 2. A disabler or flash should be carried at all times.
 
-  3. Non-security Command members may request with permit further armament.
+3. Command members may request further armament from the Head of Security.
 
-### Code Red
+***
+</details>
 
+<details>
+<summary>Code Red: There is a confirmed, hostile threat on-board the station or nearby in space.</summary>
+
+***
 #### Called by:
-Any two Command members, HoS, or Captain.
+Any two Command members, the Head of Security, or the Captain.
 
 #### Conditions:
 
-There is a confirmed, hostile threat on-board the station or nearby in space. This threat should pose active, recognizable, danger to the station and/or crew at large.
+There is a confirmed, hostile threat on-board the station or nearby in space. This threat poses active, recognizable danger to the station and/or crew at large.
 
 #### General Crew:
 
 1. Personnel are to follow the instructions of Security staff.
 
-2. Personnel are advised to shelter in place.
+2. Personnel are advised to shelter in place in their departments, bar, or other safe place.
 
 3. Failure to comply with Security personnel may result in lethal force, at the discretion of the captain.
 
-4. All personnel are to set their suit sensors to coordinates.
+4. Personnel are to set their suit sensors to coordinates.
+
 #### Security:
 
 1. Random searches are fully permitted. Security personnel may detain any personnel refusing a random search.
@@ -129,21 +131,28 @@ There is a confirmed, hostile threat on-board the station or nearby in space. Th
 
 #### Medical:
 
-It is recommended that medical entrances be set to emergency access to allow crew members to heal themselves in emergencies.
+It is recommended that medical entrances be set to emergency access to allow crew members to enter quickly in emergencies.
+***
+</details>
 
-### Code Gamma
+### Special Codes:
 
+<details>
+
+<summary>Code Gamma: There is a threat of total station destruction. </summary>
+
+***
 #### Called by:
 
 Central Command. Use a Fax Machine in order to explain the situation. Gamma is rarely called, for good reason. Captains are required to plead their case for the need of CC intervention to save the station. 
 
-## Conditions:
+#### Conditions:
 
-There is an existential threat to the station and crew, without central command intervention the station is likely to be lost.
+There is an existential threat to the station and crew, without Central Command intervention the station is likely to be lost.
 
 #### General Crew
 
- 1. Personnel must shelter in their departments or closest safe area, unless instructed otherwise.
+1. Personnel must shelter in their departments or closest safe area, unless instructed otherwise.
 
 2. Personnel are to follow the instructions of Security staff. Failure to do so may lead to their arrest.
 
@@ -153,14 +162,22 @@ There is an existential threat to the station and crew, without central command 
 
 2. Random searches are fully permitted. Security personnel may utilize lethal force in order to conduct said search if refused. 
 
- 3. The Armory should be deployed in order to handle the threat. Non-Security personnel are not to receive armory weapons unless issued by the Warden, Head of Security, or Captain.
+3. The Armory should be deployed in order to handle the threat. Non-Security personnel are not to receive armory weapons unless issued by the Warden, Head of Security, or Captain.
 
-4. Security personnel are to cooperate fully with CC and ERT. 
+4. Security personnel are to cooperate fully with Central Command and Emergency Response Teams.
+
 #### Medical:
 
 It is recommended that medical entrances be set to emergency access to allow personnel to heal themselves in emergencies.
 
-### Code Delta     
+***
+</details>
+
+<details>
+
+<summary>Code Delta: The onboard nuclear device has been armed, station destruction is imminent.</summary>
+
+***
 #### Called by:
 
 Automatically called when the on-board Nuclear Fission Device has been activated. This operation falls outside typical SOP and is mentioned here with generic guidance as the events of this happening are extremely unlikely outside of a test. 
@@ -168,8 +185,14 @@ Automatically called when the on-board Nuclear Fission Device has been activated
 #### Conditions:
 
 The on-board Nuclear Fission Device has been activated.
-### Code Yellow
 
+***
+</details>
+
+<details>
+<summary>Code Yellow: There is an atmospheric or structural threat to the station.</summary>
+
+***
 #### Called by:
 
 Any command member.
@@ -207,9 +230,15 @@ There is a moderate atmospheric or structural threat to the station that require
 2. Work with your department and security to cordon off and investigate the area.
 
 3. Work quickly to make the area safe again. Once safe, further repairs may be conducted.
+***
 
-### Code Orange
+</details>
 
+<details>
+
+<summary>Code Orange: The station has taken critical structural damage, and is unlikely to recover.</summary>
+
+***
 #### Called by:
 
 Any command member.
@@ -242,12 +271,18 @@ There is an extreme atmospheric or structural disaster on the station that makes
 #### Command:
 
 The evacuation shuttle should be called immediately. If the crew successfully ends the disaster, the shuttle should be recalled if the station is operational.
+***
 
-### Code Violet
+</details>
 
+<details>
+  
+<summary>Code Violet: There is a biohazard threat on board the station.</summary>
+
+***
 #### Called by:
 
-Any two Command members, CMO, or Captain.
+Any two Command members, the Chief Medical Officer, or the Captain.
 
 #### Conditions:
 
@@ -274,6 +309,12 @@ A Viral Pathogen has infected a significant portion of the crew. In the event of
 3. Any potentially infected personnel should be isolated or restrained. 
 
 4. A cure should be distributed to the crew once available.
+***
+
+</details>
+
+
+
 
 ## Emergency SOP
 
